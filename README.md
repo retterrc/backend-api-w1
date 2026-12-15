@@ -1,5 +1,5 @@
 # backend-api-w1 : ระบบแจ้งซ่อมคอมพิวเตอร์ (Back-End)
-ผู้จัดทำ : ชื่อ-สกุล รหัสนักศึกษา
+ผู้จัดทำ : ตุลาการ สกุลศรี 69319010029
 ## แผนภาพ UML
 - docs/uml/usecase.png
 - docs/uml/class-diagram.png
